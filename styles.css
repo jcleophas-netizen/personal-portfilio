@@ -118,3 +118,55 @@ footer {
     }
 }
 
+/* CONTACT FORM */
+#contact-form {
+    max-width: 600px;
+    margin-top: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #94A3B8;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid #0D9488;
+    border-color: #0D9488;
+}
+
+.error-message {
+    display: block;
+    color: #B91C1C;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+#form-status {
+    color: #0D9488;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#contact-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+
