@@ -2,10 +2,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="styles.css" >
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About and Contact | My Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -35,9 +36,50 @@
 
     <section>
       <h2>Contact Me</h2>
-      <p>You can contact me using the link below.</p>
-      <a href="mailto:your-email@example.com">Email Me</a>
-      <p><a href="https://github.com/your-username">My GitHub Profile</a></p>
+      <p>Have a question? Feel free to use the form below.</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name"
+                 required aria-describedby="name-error">
+          <span class="error-message" id="name-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email"
+                 required aria-describedby="email-error">
+          <span class="error-message" id="email-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5"
+                    required aria-describedby="message-error"></textarea>
+          <span class="error-message" id="message-error"></span>
+        </div>
+
+        <button type="submit" class="button">Send Message</button>
+
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <p>
+        You can also contact me using the link below.
+      </p>
+
+      <a href="mailto:jcleo1418@gmail.com">Email Me</a>
+      <p>
+        <a href="https://www.linkedin.com/in/javon-cleophas-7a6124435/">
+          My LinkedIn Profile
+        </a>
+      </p>
+      <p>
+        <a href="https://github.com/your-username">
+          My GitHub Profile
+        </a>
+      </p>
     </section>
   </main>
 
